@@ -1,0 +1,17 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "meetprajapati19"
+  },
+  "metadata": {
+    "description": "Personal collection of Claude Code skills.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "dev-tools",
+      "source": "./plugins/dev-tools",
+      "description": "Developer skills: Flutter project base setup (GetX + Dio) and more."
+    }
+  ]
+}
